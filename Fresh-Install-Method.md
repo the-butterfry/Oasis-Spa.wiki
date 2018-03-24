@@ -22,7 +22,7 @@ The following packages will be installed.
 4. Select Expand File System. Let that finish and reboot the Pi
 5. Do any updating/apt-get you may need if this is an older install
 6. `sudo apt-get install apache2`
-7. `sudo apt-get install mysql-server` I'll assume you've saved the paswword that is asked for
+7. `sudo apt-get install mysql-server` I'll assume you've saved the paswword that is asked for. The default for the website is 'raspberry'. If you change it, then you'll need to modify config.php > MySQL_pass later. **this is important**
 8. `sudo apt-get install phpmyadmin`
 9. [Configure Apache to work with PhpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/) `sudo nano /etc/apache2/apache2.conf`
 10. Add the following line at the end of apache2.conf: 
@@ -44,7 +44,7 @@ Control + X to save, type "Y" to overwrite.
 17. `sudo chmod 775 /var/www`
 18. Change the root directory of Apache `sudo nano /etc/apache2/sites-available/000-default.conf`
 19. Change /var/www/html to /var/www
-20. [this may not bee needed anymore?] `sudo visudo` Add this line to the end of the file `www-data ALL=(ALL) NOPASSWD: ALL` Press CTRL + X to save and exit.
+20. [this may not bee needed anymore?] `sudo visudo` Add this line to the end of the file `www-data ALL=(ALL) NOPASSWD: ALL`
 21. Download the latest Oasis Spa build
 22. Samba setup and upload files (TBD)
 23. Import DB: Browse to http://oasis-spa/phpmyadmin or http://IPADDRESS/phpmyadmin login with root/MySQL password you set when installing. Add Database with the name "controller". Click on controller in the left pane and click import. Select controller.sql from the root of the Raspberry Pi Web files (/var/www/html/controller.sql) upload!
