@@ -13,8 +13,8 @@ Adding sensors to the web interface
  
 2.	Create a unique folder with the Sensor ID. Sensor ID/Address folder should be placed in ‘Sensors’ folder. There are several ways to do it. If your network isn’t configured to find the DNS name OASIS-SPA, then you can substitute the IP address like \\\192.168.1.60 or whatever the IP address is. You can rename existing directories to suit if you are just modifying the existing folders. Feel free to delete sensor address folders that you won’t be using, otherwise they will show up in the website. 
 
-From Putty: `sudo mkdir /var/log/sensors/[SENSOR ID HERE]`
-UNC path: `\\oasis-spa\sensors\[ SENSOR ID HERE]`
+From Putty: `sudo mkdir /var/log/sensors/[SENSOR ID HERE]` <br />
+UNC path: `\\oasis-spa\sensors\[ SENSOR ID HERE]` <br />
 
 3.	Once you’ve created the folder, the sensor will show up in the sensor configuration interface. Navigate to Settings > Sensors > click the   search button. Then click on the sensor name and fill in details as needed. Don’t change the “Address” field. Repeat as necessary for all sensors you plan on using. If you want the sensor’s readings to show up on the main page, choose Display > Yes. “+/- Value:” is how you can calibrate the temperature readings of your sensor for accuracy. For example, if you know that your sensor typically reads 1° colder than actual water temp, then insert a value of 1. If it reads 1.5° hotter, use a value of -1.5 to accommodate the difference. 
  
