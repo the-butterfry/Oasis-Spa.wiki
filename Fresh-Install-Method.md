@@ -29,7 +29,9 @@ The following packages will be installed.
 `Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite.
 11. Install WiringPi `sudo apt-get install git-core`
 12. `git clone git://git.drogon.net/wiringPi
+
 cd wiringPi
+
 ./build`
 
 
