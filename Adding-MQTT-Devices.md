@@ -89,10 +89,11 @@ There are two Hallonlarm files of interest
 }`
 
 It is all straight forward as you can see. Your Hallonlarm.config file comes with several devices already defined, simply modify them to your needs, or to make it easier just setup your ESPurna firmware to match! If you don’t use them all, either delete or comment out the unused sections/devices.
-Relay Setup in Controller Web config
-Browse to the Relay configuration section of the controller ( http://oasis-spa/index.php?p=CONF.relays ). There is already some relays setup there for you. This is where you can edit/rename/remap/delete if you wish. When editing or adding new relays, remember the Pin you will be using is the WiringPi pin numbering. So…in the Hallonlarm config above I used BCM pin 5, which maps to Pin 21 on my Raspberry model. Models differ, so you may need to change things here. WiringPi’s website has published pin maps for all the models. To get your specific layout, use SSH to connect and type gpio readall this will show a map of your PI like so. Your model may vary
+
+### Relay Setup in Controller Web config
+Browse to the Relay configuration section of the controller ( http://oasis-spa/index.php?p=CONF.relays ). There is already some relays setup there for you. This is where you can edit/rename/remap/delete if you wish. When editing or adding new relays, remember the Pin you will be using is the WiringPi pin numbering. So…in the Hallonlarm config above I used BCM pin 5, which maps to Pin 21 on my Raspberry model. Models differ, so you may need to change things here. WiringPi’s website has published pin maps for all the models. To get your specific layout, use SSH to connect and type `gpio readall` this will show a wiring map of your Pi. Your model may vary.
  
 
-## Tankless Heaters
+### Tankless Heaters
 Tankless water heaters by law these must cut off gas/electricity after 20 minutes of operation. To reset them, you must power cycle the heater. There is an option when creating/editing a relay for this. When that is selected, your heater will cut off operations for 1 minute after 18 minutes of continuous operation. It will then reignite to resume heating after one minute. If you are using a traditional electric spa  heater, or any other type of device, be sure to select NO to the tankless option.
   
