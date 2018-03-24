@@ -26,7 +26,11 @@ The following packages will be installed.
 8. `sudo apt-get install phpmyadmin`
 9. [Configure Apache to work with PhpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/) `sudo nano /etc/apache2/apache2.conf`
 10. Add the following line at the end of apache2.conf: 
-`Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite. 
+`Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite.
+11. Install WiringPi `sudo apt-get install git-core`
+12. `git clone git://git.drogon.net/wiringPi
+cd wiringPi
+./build`
 
 
 
