@@ -39,7 +39,7 @@ The following packages will be installed.
 14. Make sure WiringPi is working correctly
 `gpio -v` 
 `gpio readall`
-15. Add the pi user to the group `sudo gpasswd -a pi www-data`
+15. Add the pi user to the group `sudo passwd -a pi www-data`
 16. `sudo chown www-data:www-data /var/www`
 17. `sudo chmod 775 /var/www`
 18. Change the root directory of Apache `sudo nano /etc/apache2/sites-available/000-default.conf`
