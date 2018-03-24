@@ -36,7 +36,8 @@ The following packages will be installed.
 
 13. To get the DS18B20 sensors working (hard wired only! not SonoffTH or IoT) `sudo nano /boot/config.txt` Add the following line
 `dtoverlay=w1-gpio`
-14. `gpio -v` 
+14. Make sure WiringPi is working correctly
+`gpio -v` 
 `gpio readall`
 15. Add the pi user to the group `sudo gpasswd -a pi www-data`
 16. `sudo chown www-data:www-data /var/www`
