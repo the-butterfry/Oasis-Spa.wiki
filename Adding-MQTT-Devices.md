@@ -35,9 +35,9 @@ This document assumes you have got your Pi’s SD card set up with Oasis Spa’s
 Hallonlarm’s files have been symlink’d to a samba share named ‘Config’ (if you chose the image install method). If you have name resolution on your network up and running correctly browsing to [\\\oasis-spa\config](\\oasis-spa\config) will get you there (if that doesn’t work for your network, \\RASPBERRY_IP_ADDRESS\config will work. The default username/password is pi/raspberry  . If you’re on a domain network oasis-spa\pi and raspberry. Please change the password. Hallonlarm is the “middle man” listener program that detects if one of the Pi’s pin states have changed. The config files below are how we set it up for your network.
 There are two Hallonlarm files of interest
 
-1.	Hallonlarm.service is where you specify your MQTT broker. One needs to be running on your network. A MQTT broker is the “server” that all the devices connect to and publish/subscribe to. All your switches/relays/temp sensors should use the same broker. The Oasis Spa’s website is both a Publisher and a Subscriber. If it detects that a MQTT message has been published for one of its configured devices, Hallonlarm will change the state of the Raspberry pin. If you turn on a device from the web interface, Hallonlarm will detect a pin state change and publish a message to the broker to change the the associated device. I use an external MQTT broker for this on my network since I use other MQTT devices in my home, but you can use the Raspberry’s internal broker, it is configured to listen on 127.0.0.1 and any wlan0/eth0 device.  You don’t have to change anything in this file to make Oasis Spa work, but if you already have a MQTT broker this is where you place It’s IP address/port. 
+1.	_**Hallonlarm.service**_ is where you specify your MQTT broker. One needs to be running on your network. A MQTT broker is the “server” that all the devices connect to and publish/subscribe to. All your switches/relays/temp sensors should use the same broker. The Oasis Spa’s website is both a Publisher and a Subscriber. If it detects that a MQTT message has been published for one of its configured devices, Hallonlarm will change the state of the Raspberry pin. If you turn on a device from the web interface, Hallonlarm will detect a pin state change and publish a message to the broker to change the the associated device. I use an external MQTT broker for this on my network since I use other MQTT devices in my home, but you can use the Raspberry’s internal broker, it is configured to listen on 127.0.0.1 and any wlan0/eth0 device.  You don’t have to change anything in this file to make Oasis Spa work, but if you already have a MQTT broker this is where you place It’s IP address/port. 
 
-2.	Hallonlarm.config is where all the MQTT IoT devices are defined and mapped. Here’s an example with items in bold annotated notes for illustrative purposes.
+2.	_**Hallonlarm.config**_ is where all the MQTT IoT devices are defined and mapped. Here’s an example with items in bold annotated notes for illustrative purposes.
 
 FIX THIS FORMATTING
 ***
@@ -88,7 +88,9 @@ FIX THIS FORMATTING
             }
         }
     }
-}"`
+}
+
+`
 
 It is all straight forward as you can see. Your Hallonlarm.config file comes with several devices already defined, simply modify them to your needs, or to make it easier just setup your ESPurna firmware to match! If you don’t use them all, either delete or comment out the unused sections/devices.
 
