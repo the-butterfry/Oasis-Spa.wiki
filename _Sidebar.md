@@ -15,3 +15,4 @@
 * [**Website Configuration**](https://github.com/the-butterfry/Oasis-Spa/wiki/Setting-up-the-controller)<br />
 
 **Other Stuff**
+* [**Parts List - DIY**](https://github.com/the-butterfry/Oasis-Spa/wiki/build-your-own-oasis)<br />
