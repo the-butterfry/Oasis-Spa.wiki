@@ -1,6 +1,5 @@
 
 ***
-
 _Oasis Spa_ can be installed most simply by starting with a full pre-installed image. This method will allow you to simply download a full OS image and drop it on a SD card, put it in a Pi and boot it up. The only thing to do is to configure the web interface and if your tub has MQTT devices configure the Hallonlarm.config file. 
 
 In this WIKI page, the only instructions supplied are high-level. I'll assume you know you how to image your RPi SD card and boot it up. 
@@ -12,4 +11,6 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 4. Put it in your Raspberry and boot it.
 5. Run 'raspi-config' to setup stuff, and things
 6. Figure out your [Network Settings](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
+7. Open a browser, the DNS name of Oasis Spa is http://Oasis-Spa you may have to use http://RPi-IPADDRESS if dns isn't working for you. 
+8. Configure Switches/Relays, Sensors to your 
 
