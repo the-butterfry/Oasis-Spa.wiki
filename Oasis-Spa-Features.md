@@ -9,6 +9,7 @@ Oasis Spa is a lightweight Raspberry Pi based Hot Tub controller. Fully configur
 *  Temperature recording
 *  Mobile optimized interface
 *  MQTT device control
+*  Based on a vanilla RPi Jessie
 *  Standard GPIO control of anything a Raspberry Pi can access
 *  Unlimited temperature sensors
 *  Configurable views on the main page
