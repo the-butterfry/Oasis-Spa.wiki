@@ -3,8 +3,11 @@
 
 _Oasis Spa_ can be installed most simply by starting with a full pre-installed image. This method will allow you to simply download and image to a SD card, put it in a Pi and boot it up. The only thing to do is to configure the web interface and if your tub has MQTT devices configure the Hallonlarm.config file. 
 
-
+In this WIKI page, the only instructions supplied are high-level. I'll assume you know you how to image your RPi SD card and boot it up. 
 ***
 
-
+1. Clone the full image file from the Master branch
+2. Unzip it
+3. Use some sort of image writing program such as [Etcher](https://etcher.io/) to write the file
+4. Put it in your Raspberry and boot it!
 
