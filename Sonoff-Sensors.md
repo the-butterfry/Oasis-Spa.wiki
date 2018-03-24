@@ -29,7 +29,7 @@ The cron_min file holds the functionality for recording temperature from the sen
 `echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");`<br />
 `exec('curl -s http://192.168.1.63/api/temperature?apikey=9E2CA07C2C799F9C >> /var/log/sensors/28FF55FA83170400/sonoff_th);` <br />
 
-3. Replace the new API KEY in the URL. The sensor API key can be found within ESPurna > Admin section.
+3. In the above lines, replace the new API KEY in the URL. The sensor API key can be found within ESPurna > Admin section.
 4. Change the IP address to the IP of your ESPurna Sensor.
 5. Save the file and go back to the main screen of the website. It may take a minute to update, but you should see sensor values show up if all your hardware is on and functioning. 
  
