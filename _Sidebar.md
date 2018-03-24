@@ -4,4 +4,4 @@
 * [**Dependencies**](https://github.com/the-butterfry/Oasis-Spa/wiki/Dependencies)<br />
 
 **[Installation](https://github.com/the-butterfry/Oasis-Spa/wiki/installation)**<br />
-
+* [**Full RPi image**](https://github.com/the-butterfry/Oasis-Spa/wiki/Dependencies**)<br />
