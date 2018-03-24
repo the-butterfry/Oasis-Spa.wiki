@@ -4,5 +4,5 @@
 * [**Dependencies**](https://github.com/the-butterfry/Oasis-Spa/wiki/Dependencies)<br />
 
 **[Installation](https://github.com/the-butterfry/Oasis-Spa/wiki/installation)
-* [**Full RPi image**](https://github.com/the-butterfry/Oasis-Spa/wiki/Image-install)<br />
+* [**https://github.com/the-butterfry/Oasis-Spa/wiki/Image-Install-Method)<br />
 * [**Fresh/Existing RPi**](https://github.com/the-butterfry/Oasis-Spa/wiki/Fresh-Install)<br />
