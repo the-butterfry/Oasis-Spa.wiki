@@ -39,53 +39,59 @@ There are two Hallonlarm files of interest
 
 2.	Hallonlarm.config is where all the MQTT IoT devices are defined and mapped. Here’s an example with items in bold annotated notes for illustrative purposes.
 
-`/*`
-`PUMP RELAY`
-`Friendly name for finding it in this config file. Below is where the device is defined by it’s topic. All messages from this device would append to the tub/pump/relay/0 topic. `
-`This is how Hallonlarm listens to each device. `
- `*/`
-`device "tub/pump/relay/0" {`
-    `/* Published name */`
-    `name = "Spa Pump"`
-    `/* Device type */`
-    `device = "pump"`
+`/*
+PUMP RELAY
+Friendly name for finding it in this config file. Below is where the device is defined by it’s topic. All messages from this device would append to the tub/pump/relay/0 topic. 
+This is how Hallonlarm listens to each device. 
 
-    `/* Exported features */`
-    `feature = {`
-        `contactSensorState = {`
-            `info = {`
-                `min = 0`
-                `max = 1`
-                `step = 1`
-                `/*`
-                  `Default is <base topic>/<feature>/get and set. With espurna the Get/Set topic is the same. `
-                 `*/`
-                `getTopic = "tub/pump/relay/0/set",`
-                `setTopic = "tub/pump/relay/0/set",`
-            `}`
-            `gpioIn = {`
-                `/* Hallonlarm uses BCM2835 pin numbers . This is the pin that will be monitored and mapped to MQTT states. Check your Raspberry’s model for mapping from PIN to BCM pin map. `
-                `Remember BCM2835 pin !=Raspberry/WiringPi pin #. The tub controller uses WiringPi pin layout. So in this case BCM pin 5 = WiringPi Pin 21 for my Raspberry Pi 3b 1.2 */`
-                `pin = 5`
-                `/* Set to true to invert the state before reporting to MQTT */`
-                `invert = false`
+/*
+PUMP RELAY
+Friendly name for finding it in this config file. Below is where the device is defined by it’s topic. All messages from this device would append to the tub/pump/relay/0 topic. 
+This is how Hallonlarm listens to each device. 
+ */
+device "tub/pump/relay/0" {
+    /* Published name */
+    name = "Spa Pump"
+    /* Device type */
+    device = "pump"
 
-                `/*`
-                  `Interval between reading GPIO state (in milliseconds). Lower value gives better precision but uses more CPU. `
-                 `There is no reason to make this any faster. In fact, it could probably be set much lower, such as 1 second`
-                `*/`
-                `readInterval = 200`
+    /* Exported features */
+    feature = {
+        contactSensorState = {
+            info = {
+                min = 0
+                max = 1
+                step = 1
+                /*
+                  Default is <base topic>/<feature>/get and set. With espurna the Get/Set topic is the same. 
+                 */
+                getTopic = "tub/pump/relay/0/set",
+                setTopic = "tub/pump/relay/0/set",
+            }
+            gpioIn = {
+                /* Hallonlarm uses BCM2835 pin numbers . This is the pin that will be monitored and mapped to MQTT states. Check your Raspberry’s model for mapping from PIN to BCM pin map. 
+                Remember BCM2835 pin !=Raspberry/WiringPi pin #. The tub controller uses WiringPi pin layout. So in this case BCM pin 5 = WiringPi Pin 21 for my Raspberry Pi 3b 1.2 */
+                pin = 5
+                /* Set to true to invert the state before reporting to MQTT */
+                invert = false
 
-                `/*`
-                  `Don't consider state changed to until 5/10 reads of the same value.`
-                  `Useful for devices that might be flapping between states. Error checking, but also adds a delay to state change.  10 reads at 200ms apart means 2 seconds delay total.`
-                `*/`
-                `minReadOpened = 5`
-                `minReadClosed = 10`
-            `}`
-        `}`
-    `}`
-`}`
+                /*
+                  Interval between reading GPIO state (in milliseconds). Lower value gives better precision but uses more CPU. 
+                 There is no reason to make this any faster. In fact, it could probably be set much lower, such as 1 second
+                */
+                readInterval = 200
+
+                /*
+                  Don't consider state changed to until 5/10 reads of the same value.
+                  Useful for devices that might be flapping between states. Error checking, but also adds a delay to state change.  10 reads at 200ms apart means 2 seconds delay total.
+                */
+                minReadOpened = 5
+                minReadClosed = 10
+            }
+        }
+    }
+}`
+
 It is all straight forward as you can see. Your Hallonlarm.config file comes with several devices already defined, simply modify them to your needs, or to make it easier just setup your ESPurna firmware to match! If you don’t use them all, either delete or comment out the unused sections/devices.
 Relay Setup in Controller Web config
 Browse to the Relay configuration section of the controller ( http://oasis-spa/index.php?p=CONF.relays ). There is already some relays setup there for you. This is where you can edit/rename/remap/delete if you wish. When editing or adding new relays, remember the Pin you will be using is the WiringPi pin numbering. So…in the Hallonlarm config above I used BCM pin 5, which maps to Pin 21 on my Raspberry model. Models differ, so you may need to change things here. WiringPi’s website has published pin maps for all the models. To get your specific layout, use SSH to connect and type gpio readall this will show a map of your PI like so. Your model may vary
