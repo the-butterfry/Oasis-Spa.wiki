@@ -5,7 +5,7 @@ Bringing IoT features to control Relays/Switches/Lights/Pumps/Heater/Anything MQ
 *  [Mosquitto Broker](https://github.com/eclipse/mosquitto) + Pub / Sub
 *  [Hallonlarm](https://github.com/hemtjanst/hallonlarm)
      * Forwards GPIO events to MQTT
-     * Listens to MQTT topics and sets GPIO outputs
+     * Listens to MQTT topics and sets GPIO states
 *  Apache 2
 *  PHP5 
 *  MySQL Database 
