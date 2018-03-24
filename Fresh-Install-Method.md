@@ -34,7 +34,13 @@ cd wiringPi
 
 ./build
 
-13. To get the DS18B20 sensors working (hard wired only! not SonoffTH or IoT) `sudo nano /boot/config.txt`
-
+13. To get the DS18B20 sensors working (hard wired only! not SonoffTH or IoT) `sudo nano /boot/config.txt` Add the following line
+"dtoverlay=w1-gpio"
+Control + X to save, type "Y" to overwrite.
+14. `gpio -v` 
+`gpio readall`
+15. Add the pi user to the group `sudo gpasswd -a pi www-data`
+16. `sudo chown www-data:www-data /var/www`
+17. `sudo chmod 775 /var/www`
 
 
