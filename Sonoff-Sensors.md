@@ -23,7 +23,7 @@ UNC path: `\\oasis-spa\sensors\[ SENSOR ID HERE]` <br />
 The cron_min file holds the functionality for recording temperature from the sensors. Once a minute it will take a new reading, write it to a file. Later in the cron_min file it will place the reading in the database. By default, I am using 3 sensors. Tub temp, Incoming temp, and ambient air temp. Incoming and Ambient are not necessary for tub operation, but very useful for fine tuning functions. 
 
 1. Navigate to \\\oasis-spa\www\html\cron_jobs\  > open cron_min.php. (`sudo nano /var/www/html/cron_jobs/cron_min.php`)
-2. In the /***** sensor value write*****/ section, place sensor Address in the two lines. To add additional sensors, copy the three lines and modify accordingly. 
+2. In the /***** sensor value write*****/ section, place Sensor ID in the two lines. To add additional sensors, copy the three lines and modify accordingly. 
 
 `/**** [PUT SENSOR NAME/FUNCTION HERE FOR EASY IDENTIFICATION] ****/ `<br />
 `echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");`<br />
