@@ -1,4 +1,4 @@
-# Adding/Modifying MQTT Devices
+### Building the core of Oasis Spa with Sonoff and ESPurna
 
 This document deals with adding MQTT enabled devices to the Oasis Spa controller. These devices can be any (IoT) device that is enabled with MQTT. MQTT is a communications protocol used by many small networked devices such as Relays, Light controllers, lights, and switches to just name a few. The whole process has a few steps and several files that need to be modified. There is nothing too complicated to do, just make sure you get the formatting correct. 
 You can add as many MQTT devices as you'd like (until you run out of unique GPIO pins on your Raspberry, but multiple MQTT devices can listen to a single pin). For example, in my Oasis Spa setup I have a shower which is connected to the same outdoor tankless heater as the circulation pump. The shower is activated by a Sonoff Touch device. This triggers a cascade of actions:
