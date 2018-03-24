@@ -11,7 +11,7 @@
 * [**Sonoff + ESPurna IoT sensors**](https://github.com/the-butterfry/Oasis-Spa/wiki/Sonoff-Sensors)<br />
 * [**Adding MQTT Devices**](https://github.com/the-butterfry/Oasis-Spa/wiki/Adding-MQTT-Devices)<br />
 
-**Configuring**
+**Configuration Manual**
 * [**Website Configuration**](https://github.com/the-butterfry/Oasis-Spa/wiki/Setting-up-the-controller)<br />
 
 **Other Stuff**
