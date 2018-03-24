@@ -24,15 +24,15 @@ The following packages will be installed.
 6. `sudo apt-get install apache2`
 7. `sudo apt-get install mysql-server` I'll assume you've saved the paswword that is asked for. The default for the website is 'raspberry'. If you change it, then you'll need to modify config.php > MySQL_pass later. **this is important**
 8. `sudo apt-get install phpmyadmin`
-9. [Configure Apache to work with PhpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/) `sudo nano /etc/apache2/apache2.conf`
+9. [Configure Apache to work with PhpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/) `sudo nano /etc/apache2/apache2.conf` 
 10. Add the following line at the end of apache2.conf: 
 `Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite.
 11. Install WiringPi `sudo apt-get install git-core`
-12. git clone git://git.drogon.net/wiringPi
+12. `git clone git://git.drogon.net/wiringPi`
 
-cd wiringPi
+`cd wiringPi`
 
-./build
+`./build`
 
 13. To get the DS18B20 sensors working (hard wired only! not SonoffTH or IoT) `sudo nano /boot/config.txt` Add the following line
 "dtoverlay=w1-gpio"
