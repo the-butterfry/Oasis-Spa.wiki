@@ -8,7 +8,7 @@
 * [**Fresh/Existing RPi**](https://github.com/the-butterfry/Oasis-Spa/wiki/Fresh-Install-Method)<br />
 
 **IoT Setup**
-* [**Sonoff + ESPurna IoT sensors**](https://github.com/the-butterfry/Oasis-Spa/wiki/IoT-Sensors)<br />
+* [**Sonoff + ESPurna IoT sensors**](https://github.com/the-butterfry/Oasis-Spa/wiki/Sonoff-Sensors)<br />
 * [**Adding MQTT Devices**](https://github.com/the-butterfry/Oasis-Spa/wiki/Adding-MQTT-Devices)<br />
 
 **Configuring**
