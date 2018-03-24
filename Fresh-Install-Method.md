@@ -46,8 +46,8 @@ Control + X to save, type "Y" to overwrite.
 19. Change /var/www/html to /var/www
 20. [this may not bee needed anymore?] `sudo visudo` Add this line to the end of the file `www-data ALL=(ALL) NOPASSWD: ALL` Press CTRL + X to save and exit.
 21. Download the latest Oasis Spa build
-22. Samba
-23. Import DB
+22. Samba setup and upload files (TBD)
+23. Import DB: Browse to http://oasis-spa/phpmyadmin or http://IPADDRESS/phpmyadmin login with root/raspberry. Add Database with the name "controller". Click on controller in the left pane and click import. Select controller.sql from the root of the Raspberry Pi Web files (/var/www/html/controller.sql) upload!
 24. Setup Cronjob `crontab -e` Add the following to the end of the file `* * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_min.php?auth=Gdw34zXrFHYDe" 1,11,21,31,41,51 * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_10minutes.php?auth=Gdw34zXrFHYDe" `
 
 
