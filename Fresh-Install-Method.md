@@ -16,7 +16,7 @@ The following packages will be installed.
 
 # Installation
 
-1. Start with a clean or existing Jessie install
+1. Start with a clean or existing Jessie install. Skip steps if you've already have these items configured.
 2. Connect to your Pi with [Putty](https://putty.org/) (or direct with monitor/keyboard if that is how you're rolling)
 3. `Sudo raspi-config`
 4. Select Expand File System. Let that finish and reboot the Pi
@@ -42,5 +42,12 @@ Control + X to save, type "Y" to overwrite.
 15. Add the pi user to the group `sudo gpasswd -a pi www-data`
 16. `sudo chown www-data:www-data /var/www`
 17. `sudo chmod 775 /var/www`
+18. Change the root directory of Apache `sudo nano /etc/apache2/sites-available/000-default.conf`
+19. Change /var/www/html to /var/www
+20. [this may not bee needed anymore?] `sudo visudo` Add this line to the end of the file `www-data ALL=(ALL) NOPASSWD: ALL` Press CTRL + X to save and exit.
+21. Download the latest Oasis Spa build
+22. Samba
+23. Import DB
+24. Setup Cronjob `crontab -e` Add the following to the end of the file `* * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_min.php?auth=Gdw34zXrFHYDe" 1,11,21,31,41,51 * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_10minutes.php?auth=Gdw34zXrFHYDe" `
 
 
