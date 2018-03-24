@@ -1,0 +1,1 @@
+Original code by Rick Feenstra and his [Instructable](http://www.instructables.com/id/Hottub-Pool-Controller-Web-Interface/)
