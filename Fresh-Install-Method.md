@@ -14,3 +14,19 @@ The following packages will be installed.
 * Hallonlarm
 ***
 
+# Installation
+
+1. Start with a clean or existing Jessie install
+2. Connect to your Pi with [Putty](https://putty.org/) (or direct with monitor/keyboard if that is how you're rolling)
+3. `Sudo raspi-config`
+4. Select Expand File System. Let that finish and reboot the Pi
+5. Do any updating/apt-get you may need if this is an older install
+6. `sudo apt-get install apache2`
+7. `sudo apt-get install mysql-server` I'll assume you've saved the paswword that is asked for, right?
+8. `sudo apt-get install phpmyadmin`
+9. [Configure Apache to work with PhpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/) `sudo nano /etc/apache2/apache2.conf`
+10. Add the following line at the end of apache2.conf: 
+`Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite. 
+
+
+
