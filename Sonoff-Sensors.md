@@ -8,7 +8,7 @@ I use [Sonoff TH10/16 Switch Sensor combo devices](https://www.itead.cc/smart-ho
 
 Flashing your device to ESPurna is beyond the scope of this document. Be sure to get your devices up and running with the new firmware before attempting to integrate them into Oasis Spa.
 
-Adding sensors to the web interface
+### Adding sensors to the web interface
 1.	Each DS18B20 sensor wire has a unique identifier that is reported to the ESPurna firmware. Copy the Sensor ID from espurna status screen to the right of the Temperature reading. This will become the Address of the sensor within the Tub website. 
 ![finding the Sensor ID](http://consciousness.camp/images/oasis-spa/espurna_ID.png)
  
