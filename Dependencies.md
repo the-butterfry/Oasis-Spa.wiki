@@ -6,3 +6,11 @@ Bringing IoT features to control Relays/Switches/Lights/Pumps/Heater/Anything MQ
 *  [Hallonlarm](https://github.com/hemtjanst/hallonlarm)
      * Forwards GPIO events to MQTT
      * Listens to MQTT topics and sets GPIO outputs
+
+
+**Installation Overview**<br />
+There are two ways to install Oasis Spa controller
+*  **An existing Raspberry Pi**
+   * Install dependencies
+   * Clone web package and copy into web dir
+*  **Image a full Jessie image with Oasis Spa fully configured**
