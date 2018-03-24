@@ -9,7 +9,7 @@ Flashing your device to ESPurna is beyond the scope of this document. Be sure to
 
 Adding sensors to the web interface
 1.	Each DS18B20 sensor wire has a unique identifier that is reported to the ESPurna firmware. Copy the Sensor ID from espurna status screen to the right of the Temperature reading. This will become the Address of the sensor within the Tub website. 
-
+![finding the Sensor ID](http://consciousness.camp/images/oasis-spa/espurna_ID.png)
  
 2.	Create a unique folder with the Sensor ID. Sensor ID/Address folder should be placed in ‘Sensors’ folder. There are several ways to do it. If your network isn’t configured to find the DNS name OASIS-SPA, then you can substitute the IP address like \\192.168.1.60 or whatever the IP address is. You can rename existing directories to suit if you are just modifying the existing folders. Feel free to delete sensor address folders that you won’t be using, otherwise they will show up in the website. 
 From Putty: sudo mkdir /var/log/sensors/[SENSOR ID HERE]
