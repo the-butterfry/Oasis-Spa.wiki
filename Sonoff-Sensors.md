@@ -16,17 +16,18 @@ Adding sensors to the web interface
 From Putty: `sudo mkdir /var/log/sensors/[SENSOR ID HERE]` <br />
 UNC path: `\\oasis-spa\sensors\[ SENSOR ID HERE]` <br />
 
-3.	Once you’ve created the folder, the sensor will show up in the sensor configuration interface. Navigate to Settings > Sensors > click the   search button. Then click on the sensor name and fill in details as needed. Don’t change the “Address” field. Repeat as necessary for all sensors you plan on using. If you want the sensor’s readings to show up on the main page, choose Display > Yes. “+/- Value:” is how you can calibrate the temperature readings of your sensor for accuracy. For example, if you know that your sensor typically reads 1° colder than actual water temp, then insert a value of 1. If it reads 1.5° hotter, use a value of -1.5 to accommodate the difference. 
+3.	Once you’ve created the folder, the sensor will show up in the sensor configuration interface. Navigate to Settings > Sensors > click the   search button. Then click on the sensor name and fill in details as needed. Don’t change the “Address” field. Repeat as necessary for all sensors you plan on using. If you want the sensor’s readings to show up on the main page, choose Display > Yes. The “+/- Value:” is how you can calibrate the temperature readings of your sensor for accuracy. For example, if you know that your sensor typically reads 1° colder than actual water temp, then insert a value of 1. If it reads 1.5° hotter, use a value of -1.5 to accommodate the difference. 
  
 
-Updating the cron_min.php file. 
+### Updating the cron_min.php file
 The cron_min file holds the functionality for recording temperature from the sensors. Once a minute it will take a new reading, write it to a file. Later in the cron_min file it will place the reading in the database. By default, I am using 3 sensors. Tub temp, Incoming temp, and ambient air temp. Incoming and Ambient are not necessary for tub operation, but very useful for fine tuning functions. 
 
-1. Navigate to \\oasis-spa\www\html\cron_jobs\  > open cron_min.php. (sudo nano /var/www/html/cron_jobs/cron_min.php)
+1. Navigate to \\\oasis-spa\www\html\cron_jobs\  > open cron_min.php. (`sudo nano /var/www/html/cron_jobs/cron_min.php`)
 2. In the /***** sensor value write*****/ section, place sensor Address in the two lines. To add additional sensors, copy the three lines and modify accordingly. 
-/**** [PUT SENSOR NAME/FUNCTION HERE FOR EASY IDENTIFICATION] ****/ 
-echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");
-exec('curl -s http://192.168.1.63/api/temperature?apikey=9E2CA07C2C799F9C >> /var/log/sensors/28FF55FA83170400/sonoff_th);
+
+`/**** [PUT SENSOR NAME/FUNCTION HERE FOR EASY IDENTIFICATION] ****/ `
+`echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");`
+`exec('curl -s http://192.168.1.63/api/temperature?apikey=9E2CA07C2C799F9C >> /var/log/sensors/28FF55FA83170400/sonoff_th);`
 
 3. Replace the new API KEY in the URL. The sensor API key can be found within ESPurna > Admin section.
 4. Change the IP address to the IP of your ESPurna Sensor.
