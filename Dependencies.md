@@ -1,0 +1,8 @@
+_**Oasis Spa**_ uses very little in the way of extra modification beyond normal Web/MySQL requirements. Based on Raspberry Pi Jessie, the following is a list of dependencies.
+
+**MQTT**<br />
+Bringing IoT features to control Relays/Switches/Lights
+*  [Mosquitto Broker](https://github.com/eclipse/mosquitto) + Pub / Sub
+*  [Hallonlarm](https://github.com/hemtjanst/hallonlarm)
+     * Forwards GPIO events to MQTT
+     * Listens to MQTT topics and sets GPIO outputs
