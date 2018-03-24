@@ -5,13 +5,13 @@
 ![](https://tg3gna.dm.files.1drv.com/y4p_gQCEfotQQV44HvHy6_046FfqTfgMc90iFo5NIETnoSM4oV6YQBsMDxvTs4SEu7saEUrz1rrtSG3599qW7xOjldbbGAqEwZRTrqSpwJ6NdbwqudUjMG3oL36r3nHFsrHTlIsLpcip1eylWTEKwudjSZOBl29DHeAuO6cZzjid86xhFRznRHF_1_aInMREq7MCfUX6YZNH_V5L_70Vr5yeg/controller.jpg?psid=1)
 
 ## Scheduling
-![](https://tg3gna.dm.files.1drv.com/y4poqRFe-mMDbtk3YOLZGd1VepIj1ZmUl4OCWzVReLocpODPBtcrUkmjqp2xXG6s61EgysNfYIN9cJVGMElY7oyjw7j-WxGsL9MPEB8-wI3P83LGGrVLCF_oQhFfB3bBRG7_haUUDI5XzQzXD8QB4f6jKOaFJ7MEKGNTppRN32Fth0UApFLYsISUKLTzAsi4GeElevylu4hUhyml41c-ctWew/scheduling.jpg?psid=1)
+![](http://consciousness.camp/images/oasis-spa/scheduling.jpg)
 
 ## Relays
-![](https://tg3gna.dm.files.1drv.com/y4prlUZBPyofbO9YTrJgb69OdA2yHKKNe565h2M1OZiKt4_2nqaStjHkecqBJ8Fzjyvx2ZxZs2JAelO05JkMIJ0XfOxRq6IDwUXnIG970VsT8eki3-ieMQz63WeqvatQ8tRl9FWwjvvhM8NN1_t1BhHDPwP_PZbGVf4nV26uONWPwUbvT07CnzjTxCcOZyoXZkhkXhRE9UkcYQgurVm1WCWnw/relays.jpg?psid=1)
+![](http://consciousness.camp/images/oasis-spa/relays.jpg)
 
 ## Sensors
-![](https://tg3gna.dm.files.1drv.com/y4p2oOSoFh-yJLEjhkcIFv6m4MtYgEkO2oY9GGaWnAoyp9i21Bw3oaXf_UC2vh2aahvKjlHeNr5aOlTkEktlJJi0WNrjeLtP4rBG9XY5DeW0-V4wWexuvmGtTieyauRy_zpf-xvfELIjqNB_mRYF6U1VsSs0H0i3zlifMTxQTPzq4ZAW-dlVvNfHaakjgD8RrOSCCOHycrIz0TkgFO8hSYqVA/sensors.jpg?psid=1)
+![](http://consciousness.camp/images/oasis-spa/sensors.jpg)
 
 ## Users
-![](https://tg3gna.dm.files.1drv.com/y4pqU7t5NxS0AfkmY3eduj9LCsTzi2Tcp6Dsu_nUY2dm83tI7UETtPDBk-d2utWK7Sd0fIqy29PuAQNrL52vRzs5n_5tZfj2UHgAu9ZUZcdtjxXwYwOFTtKu9VeWosLPo864TMoIX6Rhn8JXHN6AUXTHyEuZU96sW4Gq3u2ST5Tv4_h_ID8VAcMN5gtrcgQOQXML-U-ZCWQjFXhkBpEGQzpyQ/users.jpg?psid=1)
+![](http://consciousness.camp/images/oasis-spa/users.jpg)
