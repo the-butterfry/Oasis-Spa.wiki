@@ -9,5 +9,7 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 1. Clone the full image file from the Master branch
 2. Unzip it
 3. Use some sort of image writing program such as [Etcher](https://etcher.io/) to write the file
-4. Put it in your Raspberry and boot it!
+4. Put it in your Raspberry and boot it.
+5. Run 'raspi-config' to setup stuff, and things
+6. Figure out your [Network Settings](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
 
