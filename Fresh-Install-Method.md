@@ -33,6 +33,7 @@ The following packages will be installed.
 cd wiringPi
 
 ./build
+13. To get the DS18B20 sensors working (hard wired only! not SonoffTH or IoT) `sudo nano /boot/config.txt`
 
 
 
