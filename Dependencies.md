@@ -1,11 +1,16 @@
 _**Oasis Spa**_ uses very little in the way of extra modification beyond normal Web/MySQL requirements. Based on Raspberry Pi Jessie, the following is a list of dependencies.
 
-## MQTT<br />
+## Packages Needed<br />
 Bringing IoT features to control Relays/Switches/Lights/Pumps/Heater/Anything MQTT
 *  [Mosquitto Broker](https://github.com/eclipse/mosquitto) + Pub / Sub
 *  [Hallonlarm](https://github.com/hemtjanst/hallonlarm)
      * Forwards GPIO events to MQTT
      * Listens to MQTT topics and sets GPIO outputs
+*  Apache 2
+*  PHP5 
+*  MySQL Database 
+*  PhpMyAdmin
+*  WiringPi for GPIO Control
 
 
 ## Installation Overview<br />
@@ -13,4 +18,4 @@ There are two ways to install Oasis Spa controller
 *  **An existing Raspberry Pi or fresh Jessie install**
    * Install dependencies
    * Clone web package and copy into web dir
-*  **Image a full Jessie image with Oasis Spa fully configured**
+*  **Install a full Jessie image with Oasis Spa fully configured**
