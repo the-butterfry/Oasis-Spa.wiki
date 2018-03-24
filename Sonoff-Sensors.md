@@ -25,9 +25,9 @@ The cron_min file holds the functionality for recording temperature from the sen
 1. Navigate to \\\oasis-spa\www\html\cron_jobs\  > open cron_min.php. (`sudo nano /var/www/html/cron_jobs/cron_min.php`)
 2. In the /***** sensor value write*****/ section, place sensor Address in the two lines. To add additional sensors, copy the three lines and modify accordingly. 
 
-`/**** [PUT SENSOR NAME/FUNCTION HERE FOR EASY IDENTIFICATION] ****/ `
-`echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");`
-`exec('curl -s http://192.168.1.63/api/temperature?apikey=9E2CA07C2C799F9C >> /var/log/sensors/28FF55FA83170400/sonoff_th);`
+`/**** [PUT SENSOR NAME/FUNCTION HERE FOR EASY IDENTIFICATION] ****/ `<br />
+`echo file_put_contents("/var/log/sensors/28FF55FA83170400/sonoff_th","Current Tub Temperature \n");`<br />
+`exec('curl -s http://192.168.1.63/api/temperature?apikey=9E2CA07C2C799F9C >> /var/log/sensors/28FF55FA83170400/sonoff_th);` <br />
 
 3. Replace the new API KEY in the URL. The sensor API key can be found within ESPurna > Admin section.
 4. Change the IP address to the IP of your ESPurna Sensor.
