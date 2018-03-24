@@ -3,7 +3,8 @@ This document deals with adding sensors to the tub website. The whole process ha
 You can add as many sensors as you'd like since these networked Sonoff TH sensors use a web API to provide temperature readings. Also, you may add hard wired sensors directly to the Raspberry’s pins. Once configured the new sensor will show readings on the main page of the website if you choose. 
 
 I use [Sonoff TH10/16 Switch Sensor combo devices](https://www.itead.cc/smart-home/sonoff-th.html) flashed with [ESPurna firmware](https://github.com/xoseperez/espurna). ESPurna was chosen because it is simple, and has the features needed. Sonoff TH sensors with ESPurna don’t need to use MQTT to retrieve temperature. ESPurna has a built-in web API that can be queried to retrieve the reading, this is how we do it here.  Other firmware may be used, but the website is expecting temperature reading to be on the second line of a plain text file. Popular Sonoff firmware such as Tasmota format temperature readings in JSON format. If your favorite firmware outputs in JSON, see the following section of [cron_min.php](\\oasis-spa\cron_files\cron_min.php) to adjust how it handles the data, recode accordingly to your needs.
-Recording temp to FILE: /www/html/cron_jobs/cron_min.php line 25
+
+**Recording temp to FILE:** /www/html/cron_jobs/cron_min.php line 25
 
 Flashing your device to ESPurna is beyond the scope of this document. Be sure to get your devices up and running with the new firmware before attempting to integrate them into Oasis Spa.
 
