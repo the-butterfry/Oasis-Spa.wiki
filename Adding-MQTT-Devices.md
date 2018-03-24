@@ -1,4 +1,4 @@
-## Building the core of Oasis Spa with Sonoff and ESPurna
+## Building an IoT controlled Hot Tub
 
 This document deals with adding MQTT enabled devices to the Oasis Spa controller. It is a bit long winded, but for now it's an information dump. Perhaps later it can be broken into smaller pages. These devices can be any (IoT) device that is enabled with MQTT. MQTT is a communications protocol used by many small networked devices such as Relays, Light controllers, lights, and switches to just name a few. The whole process has a few steps and several files that need to be modified. There is nothing too complicated to do, just make sure you get the formatting correct. 
 
