@@ -28,9 +28,9 @@ The following packages will be installed.
 10. Add the following line at the end of apache2.conf: 
 `Include /etc/phpmyadmin/apache.conf` Control + X to save, type "Y" to overwrite.
 11. Install WiringPi `sudo apt-get install git-core`
-12. `git clone git://git.drogon.net/wiringPi<br />
+12. git clone git://git.drogon.net/wiringPi
 cd wiringPi
-./build`
+./build
 
 
 
