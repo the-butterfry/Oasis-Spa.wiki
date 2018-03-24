@@ -1,4 +1,4 @@
-Oasis Spa is a lightweight Raspberry Pi based Hot Tub controller. Fully configurable with the following features
+_**Oasis Spa**_ is a lightweight Raspberry Pi based Hot Tub controller. Fully configurable with the following features
 
 *  Automatic heating schedules
 *  Time based schedules
