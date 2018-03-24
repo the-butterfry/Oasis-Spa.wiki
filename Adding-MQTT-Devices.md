@@ -40,7 +40,7 @@ There are two Hallonlarm files of interest
 2.	Hallonlarm.config is where all the MQTT IoT devices are defined and mapped. Here’s an example with items in bold annotated notes for illustrative purposes.
 
 
-`/*`
+`"/*`
 `PUMP RELAY`
 `Friendly name for finding it in this config file. Below is where the device is defined by it’s topic. All messages from this device would append to the tub/pump/relay/0 topic. `
 `This is how Hallonlarm listens to each device. `
@@ -86,7 +86,7 @@ There are two Hallonlarm files of interest
             }
         }
     }
-}`
+}"`
 
 It is all straight forward as you can see. Your Hallonlarm.config file comes with several devices already defined, simply modify them to your needs, or to make it easier just setup your ESPurna firmware to match! If you don’t use them all, either delete or comment out the unused sections/devices.
 
