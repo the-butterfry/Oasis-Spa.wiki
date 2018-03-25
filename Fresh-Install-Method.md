@@ -74,3 +74,9 @@ _Start the service_<br />
 
 _Enable at boot_<br />
 `sudo systemctl enable hallonlarm.service`
+
+
+### Usernames and Passwords
+Web Interface: admin / 123456<br />
+SSH: pi / raspberry<br />
+PhpMyAdmin: root / raspberry<br />
