@@ -5,7 +5,7 @@ _Oasis Spa_ can be installed most simply by starting with a full pre-installed i
 In this WIKI page, the only instructions supplied are high-level. I'll assume you know you how to image your RPi SD card and boot it up. 
 ***
 
-1. check the releases, download the latest image file
+1. Check the releases, download the latest image file
 2. Unzip it
 3. Use some sort of image writing program such as [Etcher](https://etcher.io/) to write the file
 4. Put it in your Raspberry and boot it.
