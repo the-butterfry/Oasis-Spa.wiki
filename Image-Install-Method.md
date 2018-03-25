@@ -18,6 +18,6 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 9. You have ALOT to do.. Go build a hot tub. The software is done until you get the hardware setup and are ready to configure it all.
 
 ### Usernames and Passwords
-Web Interface: admin / 123456<br />
+[Web Interface:](http://Oasis-Spa) admin / 123456<br />
 SSH: pi / raspberry<br />
-PhpMyAdmin: root / raspberry<br />
+[PhpMyAdmin](http://Oasis-Spa/phpmyadmin) root / raspberry<br />
