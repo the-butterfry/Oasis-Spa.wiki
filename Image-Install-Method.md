@@ -12,7 +12,7 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 5. Run 'raspi-config' to setup stuff, and things
 * Expand File system -> reboot
 6. Figure out your [Network Settings](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md). Highly recommended that you make the address static, really. The IoT switches will be looking for a specific IP
-7. Open a browser, the DNS name of Oasis Spa is http://Oasis-Spa you may have to use http://RPi-IPADDRESS if dns isn't working for you. 
-7a. figure out DNS, your wife will thank you. Actually, she won't notice because it will 'just work'
+7. Open a browser, the DNS name of Oasis Spa is http://Oasis-Spa you may have to use http://RPi-IPADDRESS if dns isn't working for you. <br />
+   7a. figure out DNS, your wife will thank you. Actually, she won't notice because it will 'just work'
 8. Configure Switches/Relays, Sensors to your specific setup. If you are going full IoT, then the quickest way is to have your Pump listen to tub/pump/relay/0 and tub/heater/relay/0 this is the default Hallonlarm.conf setup. Sensors need to be individulally configured, see [Sensors Wiki](https://github.com/the-butterfry/Oasis-Spa/wiki/Sonoff-Sensors) section. 
 
