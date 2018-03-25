@@ -51,4 +51,26 @@ The following packages will be installed.
 22. Samba setup and upload files (TBD)
 23. Import DB: Browse to http://oasis-spa/phpmyadmin or http://IPADDRESS/phpmyadmin login with root/MySQL password you set when installing. Add Database with the name "controller". Click on controller in the left pane and click import. Select controller.sql from the root of the Raspberry Pi Web files (/var/www/html/controller.sql) upload!
 24. Setup Cronjob `crontab -e` Add the following to the end of the file `* * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_min.php?auth=Gdw34zXrFHYDe" 1,11,21,31,41,51 * * * * wget -q -O - "http://127.0.0.1/cron_jobs/cron_10minutes.php?auth=Gdw34zXrFHYDe" `
-25. there is more...
+25. **HALLONLARM**
+Download the binary to /usr/local/bin
+`curl -L https://github.com/hemtjanst/hallonlarm/releases/download/v0.1.0/hallonlarm_0.1.0_linux_armv7.tar.gz | sudo tar zx -C /usr/local/bin hallonlarm`
+
+# Install the unit file
+`sudo curl -Lo /etc/systemd/system/hallonlarm.service`
+`https://raw.githubusercontent.com/hemtjanst/hallonlarm/v0.1.0/hallonlarm.service`
+
+# Edit the unit file to change mqtt address
+`sudo nano /etc/systemd/hallonlarm.service`
+
+# Reload systemd
+`sudo systemctl daemon-reload`
+
+# Copy and edit the sample configuration
+`sudo curl -Lo /etc/hallonlarm.conf https://raw.githubusercontent.com/hemtjanst/hallonlarm/v0.1.0/example.conf`
+`sudo nano /etc/hallonlarm.conf`
+
+# Start the service
+`sudo systemctl start hallonlarm.service`
+
+# Enable at boot
+`sudo systemctl enable hallonlarm.service`
