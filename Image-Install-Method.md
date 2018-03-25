@@ -17,3 +17,7 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 8. Configure Switches/Relays, Sensors to your specific setup. If you are going full IoT, then the quickest way is to have your Pump listen to tub/pump/relay/0 and tub/heater/relay/0 this is the default Hallonlarm.conf setup. Sensors need to be individulally configured, see [Sensors Wiki](https://github.com/the-butterfry/Oasis-Spa/wiki/Sonoff-Sensors) section. 
 9. You have ALOT to do.. Go build a hot tub. The software is done until you get the hardware setup and are ready to configure it all.
 
+### Usernames and Passwords
+Web Interface: admin / 123456<br />
+SSH: pi / raspberry<br />
+PhpMyAdmin: root / raspberry<br />
