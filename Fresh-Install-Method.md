@@ -1,5 +1,7 @@
 ***
-If you'd like to add _Oasis Spa_ functionality to an existing Raspberry Pi, or would like to start over for yourself this guide is for you. In this guide we'll cover everything starting after a working Raspberry Pi Jessie install. Much of the following is a re-post from [Rick's Instructables Guide](http://www.instructables.com/id/Hottub-Pool-Controller-Web-Interface/). 
+If you'd like to add _Oasis Spa_ functionality to an existing Raspberry Pi, or would like to start over for yourself this guide is for you. There are quite a few steps, and sure to be some gotcha's in there depending on your setup. If you're just starting out and want to try Oasis Spa, save yourself some time. Flash the full image onto a spare SD card and boot it with your pi. If you like it, and want  to do something different with your pi as well that our Jessie imaged doesn't do, then build the full OS up below. 
+
+In this guide we'll cover everything starting after a working Raspberry Pi Jessie install. Much of the following is a re-post from [Rick's Instructables Guide](http://www.instructables.com/id/Hottub-Pool-Controller-Web-Interface/). 
 
 If you just want this thing to work and get on with the luxury, check out the [Image Install Method](https://github.com/the-butterfry/Oasis-Spa/wiki/Image-Install-Method).
 ***
