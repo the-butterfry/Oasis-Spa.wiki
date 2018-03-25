@@ -6,7 +6,8 @@
 
 **[**INSTALLATION**](https://github.com/the-butterfry/Oasis-Spa/wiki/installation)**
 * [**Full Image Install**](https://github.com/the-butterfry/Oasis-Spa/wiki/Image-Install-Method)<br />
-* [**Fresh/Existing RPi**](https://github.com/the-butterfry/Oasis-Spa/wiki/Fresh-Install-Method)<br />
+* [**Updating**](https://github.com/the-butterfry/Oasis-Spa/wiki/Updating-Oasis-Spa)<br />
+
 
 **IoT SETUP**
 * [**Sonoff + ESPurna IoT sensors**](https://github.com/the-butterfry/Oasis-Spa/wiki/Sonoff-Sensors)<br />
