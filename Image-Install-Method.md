@@ -10,7 +10,7 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 3. Use some sort of image writing program such as [Etcher](https://etcher.io/) to write the file
 4. Put it in your Raspberry and boot it.
 5. Run 'raspi-config' to setup stuff, and things
-* Expand File system -> reboot
+* Advanced Option -> Expand File system -> reboot
 6. Figure out your [Network Settings](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md). Highly recommended that you make the address static, really. The IoT switches will be looking for a specific IP
 7. Open a browser, the DNS name of Oasis Spa is http://Oasis-Spa you may have to use http://RPi-IPADDRESS if dns isn't working for you. <br />
    7a. figure out DNS, your wife will thank you. Actually, she won't. She won't notice because it will 'just work'
