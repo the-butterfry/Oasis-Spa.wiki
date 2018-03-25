@@ -77,6 +77,6 @@ _Enable at boot_<br />
 
 
 ### Usernames and Passwords
-Web Interface: admin / 123456<br />
+[Web Interface:](http://Oasis-Spa) admin / 123456<br />
 SSH: pi / raspberry<br />
-PhpMyAdmin: root / raspberry<br />
+[PhpMyAdmin:](http://Oasis-Spa/phpmyadmin) root / raspberry<br />
