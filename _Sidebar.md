@@ -2,6 +2,7 @@
 * [**Screenshots**](https://github.com/the-butterfry/Oasis-Spa/wiki/Screen-Shots)<br />
 * [**Oasis Spa Features**](https://github.com/the-butterfry/Oasis-Spa/wiki/Oasis-Spa-Features)<br />
 * [**Dependencies**](https://github.com/the-butterfry/Oasis-Spa/wiki/Dependencies)<br />
+* [**Branch Info**](https://github.com/the-butterfry/Oasis-Spa/wiki/branch-info)<br />
 
 **[**INSTALLATION**](https://github.com/the-butterfry/Oasis-Spa/wiki/installation)**
 * [**Full Image Install**](https://github.com/the-butterfry/Oasis-Spa/wiki/Image-Install-Method)<br />
