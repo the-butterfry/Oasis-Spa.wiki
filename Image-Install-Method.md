@@ -20,4 +20,4 @@ In this WIKI page, the only instructions supplied are high-level. I'll assume yo
 ### Usernames and Passwords
 [Web Interface:](http://Oasis-Spa) admin / 123456<br />
 SSH: pi / raspberry<br />
-[PhpMyAdmin](http://Oasis-Spa/phpmyadmin) root / raspberry<br />
+[PhpMyAdmin:](http://Oasis-Spa/phpmyadmin) root / raspberry<br />
