@@ -1,1 +1,1 @@
-Original code used by permission from Rick Feenstra on [Instructables](http://www.instructables.com/id/Hottub-Pool-Controller-Web-Interface/)
+Original code by Rick Feenstra used with permission [Instructables](http://www.instructables.com/id/Hottub-Pool-Controller-Web-Interface/)
